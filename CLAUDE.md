@@ -1,7 +1,8 @@
 # Network Utilization Automation
 
 ## Commands
-- Install: pip install -r requirements.txt && pip install -r requirements-dev.txt
+- Install: pip install -c constraints.txt -r requirements.txt -r requirements-dev.txt
+- Regenerate lock: see the header comment in constraints.txt
 - Env: copy .env.example to .env (DATA_SOURCE=demo needs no credentials)
 - Lint: ruff check src tests
 - Test: pytest -q
